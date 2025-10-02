@@ -75,6 +75,6 @@ package git.ice2_testgit;
 public class ICE2_TESTGit {
 
     public static void main(String[] args) {
-        System.out.println("rev  1 local ");
+        System.out.println("rev  2 local ");
     }
 }
